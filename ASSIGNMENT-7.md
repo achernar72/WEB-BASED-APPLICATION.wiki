@@ -40,5 +40,9 @@ the following are the steps required to complete the task.
 # step2: code for the html to display the output using the d3 js features.
 ![](https://github.com/achernar72/WEB-BASED-APPLICATION/blob/master/Assignment7/Documentation/web79.png)
 
-# step3: Final output of the task2 
+# step3: Final output of the task2
+ ![](https://github.com/achernar72/WEB-BASED-APPLICATION/blob/master/Assignment7/Documentation/web78.png)
+
+# THANK YOU 
+
 
