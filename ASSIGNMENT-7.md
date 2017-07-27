@@ -18,9 +18,27 @@ Next i have written the code in html and imported the json file into the java sc
 # step4: tweets collection stopped after some time
 ![](https://github.com/achernar72/WEB-BASED-APPLICATION/blob/master/Assignment7/Documentation/web74.png)
 
+# step5: code for the bubble chart.
+![](https://github.com/achernar72/WEB-BASED-APPLICATION/blob/master/Assignment7/Documentation/web76.png)
+
+#step6: output for the task 1 showing the result in bubble chart 
+![](https://github.com/achernar72/WEB-BASED-APPLICATION/blob/master/Assignment7/Documentation/web75.png)
+
+
 
 
 Task 2:
 now we to create the story for task 2. my story is I have taken that a family tree as my story that i am going to display the family tree of the ambani’s family and displayed those tree with some features like zoom and panning features.
 Below is the edited format of the  HiraChand Govardhandas Ambani
- json tree and I have written the code for it
+ json tree and I have written the code for it.
+
+the following are the steps required to complete the task.
+
+# step1: code for the tree format of the family of HiraChand Govardhandas Ambani
+![](https://github.com/achernar72/WEB-BASED-APPLICATION/blob/master/Assignment7/Documentation/web77.png)
+
+# step2: code for the html to display the output using the d3 js features.
+![](https://github.com/achernar72/WEB-BASED-APPLICATION/blob/master/Assignment7/Documentation/web79.png)
+
+# step3: Final output of the task2 
+
